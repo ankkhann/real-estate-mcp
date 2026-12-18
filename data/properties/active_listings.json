@@ -1899,12 +1899,202 @@
         "date": "2024-03-20",
         "time": "1:00 PM - 4:00 PM"
       }
+    },
+    {
+      "id": "PROP051",
+      "address": "1402 Seaside Dr #3B",
+      "city": "Port Aransas",
+      "state": "TX",
+      "zip_code": "78373",
+      "area": "Beachfront",
+      "property_type": "Condominium",
+      "style": "Coastal",
+      "year_built": 1984,
+      "price": 329000,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "square_feet": 1150,
+      "lot_size": "N/A (condo)",
+      "description": "Beachfront condo with Gulf views from the private balcony, steps from the sand. Updated kitchen and baths, two bedrooms, two full baths.",
+      "features": [
+        "Beachfront",
+        "Beach view",
+        "Gulf views",
+        "Private balcony",
+        "Community pool",
+        "HOA included"
+      ],
+      "images": [
+        "https://example.com/prop051_main.jpg",
+        "https://example.com/prop051_balcony.jpg",
+        "https://example.com/prop051_view.jpg"
+      ],
+      "agent_id": "AGENT001",
+      "list_date": "2026-12-01",
+      "status": "Active",
+      "open_house": {
+        "scheduled": false,
+        "date": null,
+        "time": null
+      }
+    },
+    {
+      "id": "PROP052",
+      "address": "408 Front Beach Rd #617",
+      "city": "Panama City Beach",
+      "state": "FL",
+      "zip_code": "32413",
+      "area": "Front Beach",
+      "property_type": "Condominium",
+      "style": "Contemporary",
+      "year_built": 2001,
+      "price": 239900,
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "square_feet": 720,
+      "lot_size": "N/A (condo)",
+      "description": "Beach view one-bedroom condo on the Panama City Beach strip with Gulf views. Fully furnished and turnkey, well suited to a vacation rental.",
+      "features": [
+        "Beach view",
+        "Gulf views",
+        "Fully furnished",
+        "Community pool",
+        "Rental friendly",
+        "Elevator"
+      ],
+      "images": [
+        "https://example.com/prop052_main.jpg",
+        "https://example.com/prop052_living.jpg",
+        "https://example.com/prop052_view.jpg"
+      ],
+      "agent_id": "AGENT002",
+      "list_date": "2026-12-01",
+      "status": "Active",
+      "open_house": {
+        "scheduled": false,
+        "date": null,
+        "time": null
+      }
+    },
+    {
+      "id": "PROP053",
+      "address": "3120 Beach Blvd Unit 12",
+      "city": "Gulf Shores",
+      "state": "AL",
+      "zip_code": "36542",
+      "area": "Gulf Shores",
+      "property_type": "Townhouse",
+      "style": "Coastal",
+      "year_built": 2008,
+      "price": 339500,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "square_feet": 1480,
+      "lot_size": "N/A (townhouse)",
+      "description": "Beach view townhouse a short walk to the sand, with a second-floor deck overlooking the dunes. Attached garage and an open main living area.",
+      "features": [
+        "Beach view",
+        "Walk to beach",
+        "Second-floor deck",
+        "Attached garage",
+        "Community pool",
+        "Open floor plan"
+      ],
+      "images": [
+        "https://example.com/prop053_main.jpg",
+        "https://example.com/prop053_deck.jpg",
+        "https://example.com/prop053_kitchen.jpg"
+      ],
+      "agent_id": "AGENT001",
+      "list_date": "2026-12-01",
+      "status": "Active",
+      "open_house": {
+        "scheduled": false,
+        "date": null,
+        "time": null
+      }
+    },
+    {
+      "id": "PROP054",
+      "address": "9650 Shore Dr #1808",
+      "city": "Myrtle Beach",
+      "state": "SC",
+      "zip_code": "29572",
+      "area": "Oceanfront",
+      "property_type": "Condominium",
+      "style": "High-rise",
+      "year_built": 1996,
+      "price": 298000,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "square_feet": 1020,
+      "lot_size": "N/A (condo)",
+      "description": "Oceanfront condo with ocean views from the living room and primary bedroom. Building has a pool and direct beach access.",
+      "features": [
+        "Oceanfront",
+        "Ocean view",
+        "Beach access",
+        "Pool",
+        "Elevator",
+        "Balcony"
+      ],
+      "images": [
+        "https://example.com/prop054_main.jpg",
+        "https://example.com/prop054_balcony.jpg",
+        "https://example.com/prop054_view.jpg"
+      ],
+      "agent_id": "AGENT002",
+      "list_date": "2026-12-01",
+      "status": "Active",
+      "open_house": {
+        "scheduled": false,
+        "date": null,
+        "time": null
+      }
+    },
+    {
+      "id": "PROP055",
+      "address": "1811 Seawall Blvd",
+      "city": "Galveston",
+      "state": "TX",
+      "zip_code": "77550",
+      "area": "East Beach",
+      "property_type": "Single Family Home",
+      "style": "Beach cottage",
+      "year_built": 1958,
+      "price": 315000,
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "square_feet": 1100,
+      "lot_size": "0.12 acres",
+      "description": "Beachfront cottage on the seawall with direct Gulf views and a wraparound deck. Updated systems and storm shutters.",
+      "features": [
+        "Beachfront",
+        "Gulf views",
+        "Wraparound deck",
+        "Storm shutters",
+        "Fenced yard",
+        "Updated systems"
+      ],
+      "images": [
+        "https://example.com/prop055_main.jpg",
+        "https://example.com/prop055_deck.jpg",
+        "https://example.com/prop055_view.jpg"
+      ],
+      "agent_id": "AGENT001",
+      "list_date": "2026-12-01",
+      "status": "Active",
+      "open_house": {
+        "scheduled": false,
+        "date": null,
+        "time": null
+      }
     }
   ],
-  "total_listings": 50,
+  "total_listings": 55,
   "price_range": {
-    "min": 355000,
+    "min": 239900,
     "max": 1850000,
-    "average": 737360
+    "average": 697989
   }
 } 
